@@ -446,10 +446,10 @@ window.DASHBOARD =
       "M": "Men",
       "U": "Not recorded"
     },
-    "citationsTotal": 415,
+    "citationsTotal": 418,
     "hIndex": 10,
     "i10Index": 12,
-    "asOf": "8 November 2026"
+    "asOf": "25 November 2026"
   },
   "papers": [
     {
@@ -986,13 +986,13 @@ window.DASHBOARD =
       ],
       "url": "https://doi.org/10.1038/s41598-022-05434-1",
       "ids": "Sci Rep 12(1) · 7 Feb 2022 · Top 100 in Sustainability 2022",
-      "citations": 71,
+      "citations": 73,
       "citationsByYear": {
         "2022": 8,
         "2023": 13,
         "2024": 11,
         "2025": 16,
-        "2026": 23
+        "2026": 25
       }
     },
     {
@@ -1166,7 +1166,7 @@ window.DASHBOARD =
       ],
       "url": "https://doi.org/10.1145/3184558.3191567",
       "ids": "Companion WWW '18 pp. 1277–1285 · arXiv:1803.02422",
-      "citations": 18,
+      "citations": 19,
       "citationsByYear": {
         "2020": 1,
         "2021": 6,
@@ -1174,7 +1174,7 @@ window.DASHBOARD =
         "2023": 2,
         "2024": 2,
         "2025": 4,
-        "2026": 2
+        "2026": 3
       }
     },
     {
@@ -1898,7 +1898,7 @@ window.DASHBOARD =
     "2023": 54,
     "2024": 53,
     "2025": 53,
-    "2026": 85,
+    "2026": 88,
     "2027": 1
   }
 };
