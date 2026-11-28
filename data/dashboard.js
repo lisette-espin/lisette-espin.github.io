@@ -446,10 +446,10 @@ window.DASHBOARD =
       "M": "Men",
       "U": "Not recorded"
     },
-    "citationsTotal": 418,
+    "citationsTotal": 419,
     "hIndex": 10,
     "i10Index": 12,
-    "asOf": "25 November 2026"
+    "asOf": "28 November 2026"
   },
   "papers": [
     {
@@ -517,9 +517,9 @@ window.DASHBOARD =
       ],
       "url": "https://doi.org/10.1145/3770855.3817543",
       "ids": "SIGKDD v2 · extended: arXiv:2602.08873",
-      "citations": 1,
+      "citations": 2,
       "citationsByYear": {
-        "2026": 1
+        "2026": 2
       }
     },
     {
@@ -1898,7 +1898,7 @@ window.DASHBOARD =
     "2023": 54,
     "2024": 53,
     "2025": 53,
-    "2026": 88,
+    "2026": 89,
     "2027": 1
   }
 };
