@@ -90,7 +90,7 @@ window.DASHBOARD =
   },
   "profile": {
     "name": "Lisette Espín-Noboa",
-    "role": "Computational social scientist working on algorithm auditing and network inequality — who gets ranked, recommended and seen, and why.",
+    "role": "Computational social scientist working on algorithm auditing, network inequality, and network fairness — who gets ranked, recommended or seen, and why.",
     "affiliations": [
       "Graz University of Technology",
       "Complexity Science Hub"
@@ -449,7 +449,7 @@ window.DASHBOARD =
     "citationsTotal": 419,
     "hIndex": 10,
     "i10Index": 12,
-    "asOf": "28 November 2026"
+    "asOf": "29 November 2026"
   },
   "papers": [
     {
@@ -620,7 +620,6 @@ window.DASHBOARD =
       "year": 2026,
       "title": "ASCI: Academic Social Capital Index",
       "authors": [
-        "C. Salazar",
         "A. Tapia",
         "L. Espín-Noboa"
       ],
@@ -640,9 +639,8 @@ window.DASHBOARD =
       "title": "Network effects in Academic Hiring",
       "authors": [
         "L. Espín-Noboa",
-        "B. Kollanyi",
         "A. Stefkovics",
-        "R. Stütz",
+        "B. Kollanyi",
         "J. Koltai",
         "F. Karimi"
       ],
