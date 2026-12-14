@@ -35,6 +35,7 @@
     ],
     "alumniOf": [
       "Escuela Superior Politécnica del Litoral",
+      "Universität des Saarlandes",
       "University of Koblenz-Landau"
     ],
     "siteUrl": "https://lisette-espin.github.io/"
@@ -216,7 +217,7 @@
         "to": "Present"
       },
       {
-        "role": "Research Fellow",
+        "role": "Research Associate",
         "group": "Algorithmic Fairness & Network Inequality",
         "org": "Complexity Science Hub",
         "place": "Vienna, Austria",
@@ -597,7 +598,7 @@
     {
       "id": "p28",
       "year": 2026,
-      "title": "Network effects in Academic Hiring",
+      "title": "Networked merit: How networks and culture reshape academic hiring",
       "authors": [
         "L. Espín-Noboa",
         "A. Stefkovics",

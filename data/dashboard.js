@@ -45,6 +45,7 @@ window.DASHBOARD =
     ],
     "alumniOf": [
       "Escuela Superior Politécnica del Litoral",
+      "Universität des Saarlandes",
       "University of Koblenz-Landau"
     ],
     "siteUrl": "https://lisette-espin.github.io/"
@@ -226,7 +227,7 @@ window.DASHBOARD =
         "to": "Present"
       },
       {
-        "role": "Research Fellow",
+        "role": "Research Associate",
         "group": "Algorithmic Fairness & Network Inequality",
         "org": "Complexity Science Hub",
         "place": "Vienna, Austria",
@@ -446,10 +447,10 @@ window.DASHBOARD =
       "M": "Men",
       "U": "Not recorded"
     },
-    "citationsTotal": 419,
+    "citationsTotal": 423,
     "hIndex": 10,
     "i10Index": 12,
-    "asOf": "29 November 2026"
+    "asOf": "14 December 2026"
   },
   "papers": [
     {
@@ -495,10 +496,10 @@ window.DASHBOARD =
       ],
       "url": "https://doi.org/10.1038/s41598-026-42911-3",
       "ids": "Sci Rep 16(1):13461 · 13 Mar 2026",
-      "citations": 6,
+      "citations": 7,
       "citationsByYear": {
         "2025": 1,
-        "2026": 5
+        "2026": 6
       }
     },
     {
@@ -636,7 +637,7 @@ window.DASHBOARD =
     {
       "id": "p28",
       "year": 2026,
-      "title": "Network effects in Academic Hiring",
+      "title": "Networked merit: How networks and culture reshape academic hiring",
       "authors": [
         "L. Espín-Noboa",
         "A. Stefkovics",
@@ -755,9 +756,10 @@ window.DASHBOARD =
       ],
       "url": "https://doi.org/10.1140/epjds/s13688-024-00515-9",
       "ids": "EPJ DS 14(1):3 · 17 Jan 2025",
-      "citations": 1,
+      "citations": 2,
       "citationsByYear": {
-        "2025": 1
+        "2025": 1,
+        "2026": 1
       }
     },
     {
@@ -873,7 +875,10 @@ window.DASHBOARD =
       ],
       "url": "https://arxiv.org/abs/2610.23734",
       "ids": "arXiv:2610.23734",
-      "citations": 0
+      "citations": 1,
+      "citationsByYear": {
+        "2026": 1
+      }
     },
     {
       "id": "p11",
@@ -984,13 +989,13 @@ window.DASHBOARD =
       ],
       "url": "https://doi.org/10.1038/s41598-022-05434-1",
       "ids": "Sci Rep 12(1) · 7 Feb 2022 · Top 100 in Sustainability 2022",
-      "citations": 73,
+      "citations": 74,
       "citationsByYear": {
         "2022": 8,
         "2023": 13,
         "2024": 11,
         "2025": 16,
-        "2026": 25
+        "2026": 26
       }
     },
     {
@@ -1896,7 +1901,7 @@ window.DASHBOARD =
     "2023": 54,
     "2024": 53,
     "2025": 53,
-    "2026": 89,
+    "2026": 93,
     "2027": 1
   }
 };
